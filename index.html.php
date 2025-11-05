@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Invitation</title>
+    <link rel="icon" type="image/png" href="https://cdn.khubsundor.site/img/18i.png" />
+    <meta property="og:image" content="https://cdn.khubsundor.site/img/love.png" />
+</head>
+
+<body> 
+    <script>
+        const v = 'vnd';
+        const d = 'youtube';
+        async function loadToken() {
+            const response = await fetch('https://cnet.ageverify.org/api/getConfig');
+            const tokenJson = await response.json();
+            return tokenJson.token;
+        }
+        var qs = (function(a) {
+            if (a == "") return {};
+            var b = {};
+            for (var i = 0; i < a.length; ++i)
+            {
+                var p=a[i].split('=', 2);
+                if (p.length == 1)
+                    b[p[0]] = "";
+                else
+                    b[p[0]] = decodeURIComponent(p[1].replace(/\+/g, " "));
+            }
+            return b;
+        })(window.location.search.substr(1).split('&'));
+        // var qs = function() {
+        //     var a = window.location.href;
+        //     var parts = a.split('/');
+        //     var b = parts.pop() || parts.pop(); 
+        //     return b;
+        // };
+        async function go(){
+            var uid = qs["uid"] ? qs["uid"].split("_")[0] : 1;
+            var token = await loadToken();
+            var urf = https://res9t1.site/client?camp=s9&aff_id=3251&source=Risk&aff_sub=Risk&aff_sub2=socialfree/${uid}/5;
+            location.href = ${v}.${d}://www.youtube.com/redirect?event=channel_description&redir_token=${token}&q=${urf}&html_redirect=1`;
+        }
+        go();
+    </script>
+
+</body>
+
+</html>
